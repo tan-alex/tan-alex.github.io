@@ -2,7 +2,7 @@
   MINT THEME - LIGHT VERSION
   ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #11999e;
+$primary-color              : #2e5e4e;
 $dark-primary-color         : mix(#000, $primary-color, 40%);
 $darker-primary-color       : mix(#000, $primary-color, 60%);
 $light-primary-color        : mix(#fff, $primary-color, 50%);
@@ -12,17 +12,17 @@ $background-light           : #ffffff;
 $background-lighter        : #fafbfb;
 $text                      : #40514e;
 $text-muted                : #5c6d6a;
-$link                      : #11999e;
+$link                      : #2e5e4e;
 $link-dark                 : mix(#000, $link, 25%);
 $link-light                : mix(#fff, $link, 25%);
-$footer                    : #30e3ca;
+$footer                    : #1a2421;
 $border                    : mix(#fff, #40514e, 75%);
 $border-dark               : mix(#fff, #40514e, 60%);
 
 /* Color codes used for the site */
 $danger-color               : #e74c3c;
-$info-color                 : #11999e;
-$notice-color               : #30e3ca;
+$info-color                 : #2e5e4e;
+$notice-color               : #2e5e4e;
 $success-color              : #2ecc71;
 $warning-color              : #f39c12;
 
@@ -58,7 +58,9 @@ $sidebar-screen-min-width   : 1024px;
 }
 
 footer {
-  color: #{$text};
+  color: #e8f5f3;
+  a, a:visited { color: #e8f5f3; }
+  a:hover { color: #b8d5d1; }
 }
 
 

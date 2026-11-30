@@ -23,7 +23,7 @@ I am a second-year Research Associate in the Economic Research Department at the
 
 I am filling in this site gradually, since graduate applications take priority for now.
 
-This site is a mix of the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) and its fork [Academic Pages](https://academicpages.github.io/). For readability, I use the font [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible).
+This site is a mix of the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) and its fork [Academic Pages](https://academicpages.github.io/). I use the font [Cormorant Garamond](https://fonts.google.com/specimen/Cormorant+Garamond).
 
 ## Background
 
