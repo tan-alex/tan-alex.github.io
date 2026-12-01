@@ -9,7 +9,10 @@ header:
 
 {% include base_path %}
 
-My research is in macro finance and political economy. Side projects, software, and journalism are on the [Projects](/portfolio/) page.
+I am currently working in these fields:
+
+- [Field]
+- [Field]
 
 Working Papers
 ======
@@ -18,18 +21,6 @@ Working Papers
 with Huberto Ennis  
 *Working paper, 2026*  
 Estimates the balance-sheet size, as a share of GDP, below which repo rates become sharply more sensitive to Treasury issuance.
-
-Policy Publications
-======
-
-**Nonlinearities in Consumer Sentiment**  
-with Santiago Pinto and Horacio Sapriza  
-*Economic Brief*, Federal Reserve Bank of Richmond, forthcoming
-
-**[What Foot Traffic Reveals About Demand](https://www.richmondfed.org/publications/research/econ_focus/2026/q3_research_spotlight)**  
-Solo-authored  
-*Econ Focus*, Third Quarter 2026, Federal Reserve Bank of Richmond (Research Spotlight)  
-Discusses Azzimonti, Wiczer, and Xuan, "Estimating Demand Shocks from Foot Traffic: A Big-Data Approach" ([Richmond Fed Working Paper 26-05](https://www.richmondfed.org/publications/research/working_papers/2026/wp_26-05)).
 
 Conference Papers
 ======

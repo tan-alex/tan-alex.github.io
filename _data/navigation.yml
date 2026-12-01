@@ -15,6 +15,12 @@ main:
 
   - title: "Projects"
     url: /portfolio/
+
+  - title: "Insights"
+    url: /insights/
+
+  - title: "Blog"
+    url: "#"
         
   # - title: "Blog Posts"
   #   url: /year-archive/
