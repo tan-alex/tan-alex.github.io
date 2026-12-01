@@ -19,12 +19,6 @@ with Huberto Ennis
 *Working paper, 2026*  
 Estimates the balance-sheet size, as a share of GDP, below which repo rates become sharply more sensitive to Treasury issuance.
 
-**[Bribes Behind Closed Doors: A Signaling Game of Corruption, Noisy Outcomes, and Electoral Accountability](/portfolio/02-corruption-signaling-game/)**  
-Solo-authored  
-*Working paper, 2026*  
-[Paper (PDF)](/files/corruption_signaling_game.pdf)  
-A signaling model of when voters can discipline corrupt politicians who can only be judged by noisy policy outcomes.
-
 Policy Publications
 ======
 
