@@ -45,8 +45,10 @@ html[data-theme="dark"] {
   --global-link-color                 : #{$link};
   --global-link-color-hover           : #{$link-dark};
   --global-link-color-visited         : #{$link-light};
-  --global-masthead-link-color        : #{$text};
-  --global-masthead-link-color-hover  : #{$primary-color};
+  --global-masthead-bg-color          : #{$footer};
+  --global-masthead-link-color        : #{$text-muted};
+  --global-masthead-link-color-hover  : #{$text};
+  --global-masthead-selected-color    : #{$text};
   --global-text-color                 : #{$text};
   --global-text-color-light           : #{$text-muted};
   --global-thead-color                : #{$background-lighter};

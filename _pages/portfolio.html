@@ -9,11 +9,9 @@ header:
 
 {% include base_path %}
 
-<p>My papers are on the <a href="{{ base_path }}/research/">Research</a> page. This page collects side projects.</p>
-
 
 {% for post in site.portfolio %}
-  {% unless post.research %}
+  {% unless post.exclude_from_projects %}
   {% include archive-single.html %}
   {% endunless %}
 {% endfor %}
