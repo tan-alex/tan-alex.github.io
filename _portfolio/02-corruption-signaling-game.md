@@ -2,6 +2,7 @@
 title: "Bribes Behind Closed Doors: A Signaling Game of Corruption, Noisy Outcomes, and Electoral Accountability"
 excerpt: "A course project (Econ 521, Fall 2024) that I'm extending for fun."
 collection: portfolio
+research: true
 ---
 
 A course project (Econ 521, Fall 2024) that I'm extending for fun. [Paper (PDF)](/files/corruption_signaling_game.pdf) · [Original course version (PDF)](/files/corruption_signaling_game_original.pdf)
