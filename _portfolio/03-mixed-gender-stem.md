@@ -2,6 +2,7 @@
 title: "Why Not Participate in a Mixed-Gender Training Program in STEM?"
 excerpt: "Eagan, B., Tan, A., & Rosich, L. (2024). Sixth International Conference on Quantitative Ethnography."
 collection: portfolio
+research: true
 ---
 
 Eagan, B., Tan, A., & Rosich, L. (2024). Sixth International Conference on Quantitative Ethnography. [Poster (PDF)](/files/ceibal_jap_poster.pdf)
