@@ -14,6 +14,7 @@ redirect_from:
 Education
 ======
 * **University of Wisconsin–Madison**, B.A. in Economics (Mathematical Emphasis) and Data Science, Graduated May 2025
+  * [Quantitative coursework](/coursework/)
 * **Virginia Commonwealth University**, Non-degree-seeking student, Sept. 2025 – Dec. 2025
 
 Research Experience
