@@ -1,7 +1,9 @@
 ---
 layout: archive
-title: "Insights"
-permalink: /insights/
+title: "Articles"
+permalink: /articles/
+redirect_from:
+  - /insights/
 author_profile: true
 header:
   image: banner2.jpg

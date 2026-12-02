@@ -16,8 +16,8 @@ main:
   - title: "Projects"
     url: /portfolio/
 
-  - title: "Insights"
-    url: /insights/
+  - title: "Articles"
+    url: /articles/
 
   - title: "Blog"
     url: "#"
