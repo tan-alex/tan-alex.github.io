@@ -9,10 +9,25 @@ header:
 
 {% include base_path %}
 
+{% comment %}
+Set `project_group: data-science` on a portfolio item to list it under Data Science.
+Everything else that isn't excluded goes under Other.
+{% endcomment %}
 
-{% for post in site.portfolio %}
-  {% unless post.exclude_from_projects %}
+{% assign projects = site.portfolio | where_exp: "item", "item.exclude_from_projects != true" %}
+{% assign data_science = projects | where: "project_group", "data-science" %}
+{% assign other = projects | where_exp: "item", "item.project_group != 'data-science'" %}
+
+{% if data_science.size > 0 %}
+<h2 class="archive__subtitle">Data Science</h2>
+{% for post in data_science %}
   {% include archive-single.html %}
-  {% endunless %}
 {% endfor %}
+{% endif %}
 
+{% if other.size > 0 %}
+<h2 class="archive__subtitle">Other</h2>
+{% for post in other %}
+  {% include archive-single.html %}
+{% endfor %}
+{% endif %}

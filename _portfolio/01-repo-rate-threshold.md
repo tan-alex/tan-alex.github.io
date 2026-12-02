@@ -3,6 +3,9 @@ title: "Estimating the Liquidity Supply Threshold of Repo Rate Sensitivity"
 excerpt: "With Huberto Ennis."
 collection: portfolio
 exclude_from_projects: true
+permalink: /research/repo-rate-threshold/
+redirect_from:
+  - /portfolio/01-repo-rate-threshold/
 ---
 
 With Huberto Ennis.
