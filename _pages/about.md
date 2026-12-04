@@ -11,7 +11,7 @@ redirect_from:
 
 Last updated: 2026 Nov 29
 
-I am a second-year Research Associate in the Economic Research Department at the Federal Reserve Bank of Richmond, working with Dr. Huberto Ennis, Dr. Santiago Pinto, and Dr. Horacio Sapriza primarily on time series forecasting projects in macro finance and urban economics. I studied Economics with Math Emphasis and Data Science for my Bachelor's, with a special focus in machine learning applications to social science. My primary research interests span development, public finance, and political economy with a methodological focus in machine learning and causal inference tools.
+I am a second-year Research Associate in the Economic Research Department at the Federal Reserve Bank of Richmond, working with Dr. Huberto Ennis, Dr. Santiago Pinto, and Dr. Horacio Sapriza primarily on time series forecasting projects in macro finance and urban economics. I studied Economics and Data Science for my Bachelor's, with a special focus in machine learning applications to social science. My primary research interests span learning, labor, public finance, and political economy with a methodological focus in machine learning and causal inference tools.
 
 ## Links
 
